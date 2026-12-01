@@ -1,0 +1,16 @@
+# Temporary and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Verification & scratch scripts
+verify_site.py
+scratch/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
